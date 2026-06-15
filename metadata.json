@@ -1,0 +1,6 @@
+{
+  "name": "قمة الطاقة لتجارة المشتقات النفطية",
+  "description": "الموقع الرسمي لشركة قمة الطاقة لتجارة المشتقات النفطية والخدمات التجارية واللوجستية والنقل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
